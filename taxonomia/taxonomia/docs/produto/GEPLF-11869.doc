@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#GEPLF-11869] Criar interface de parametrização para ICORs de gestão de conteúdo</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://jira.bradesco.com.br:8443/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [GEPLF-11869]&nbsp;<a href="https://jira.bradesco.com.br:8443/browse/GEPLF-11869">Criar interface de parametrização para ICORs de gestão de conteúdo</a>
+            <span class="subText">
+               Criado: 03/jul/26                   &nbsp;Atualizado: 08/jul/26
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Situação:</b></td>
+        <td width="80%">Product Backlog</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Projeto:</b></td>
+        <td width="80%"><a href="https://jira.bradesco.com.br:8443/secure/BrowseProject.jspa?id=25200">GESTAO DE CONTEUDO | Plataforma Funcional </a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componente(s):</b></td>
+            <td>
+                            Nenhum
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versões Afetadas:</b></td>
+            <td>
+                            Nenhum
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versões Corrigidas:</b></td>
+            <td>
+                            Nenhum
+                </td>
+    </tr>
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            História
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridade:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Média
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Solicitante:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                            <a class="user-hover" rel="H954062" id="word_reporter_H954062" href="https://jira.bradesco.com.br:8443/secure/ViewProfile.jspa?name=H954062">TREICE DOS SANTOS VICTORIO</a>
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Responsável:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    Sem responsável
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolução:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Não Resolvido
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Rótulos:</b>
+        </td>
+        <td id="labels-6643288-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Nenhum
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Tempo Restante:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconhecido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tempo Gasto:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconhecido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tempo Estimado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconhecido
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+            <tr>
+            <td bgcolor="#f0f0f0" width="20%" valign="top">
+                <b>Item Relacionado:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" class="noPadding">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" class="blank">
+                                            <tr>
+                            <td colspan="4" bgcolor="#f0f0f0">
+                                <b>Cloners</b><br/>
+                            </td>
+                        </tr>
+                                                                <tr>
+            <td>
+                is cloned by
+            </td>
+            <td>
+                <a href="https://jira.bradesco.com.br:8443/browse/GEPLF-11870">
+                     GEPLF-11870                 </a>
+            </td>
+            <td>
+                Criar microsserviço CRUD para gestão ...
+            </td>
+            <td>
+                Product Backlog
+            </td>
+        </tr>
+                                        </table>
+            </td>
+        </tr>
+    
+
+
+
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Tipo:</b></td>
+                <td id="customfield_14103-6643288-value" class="value" bgcolor="#ffffff" width="80%">    Negócio
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Epic Link:</b></td>
+                <td id="customfield_10101-6643288-value" class="value" bgcolor="#ffffff" width="80%">
+    <a class="aui-label ghx-label-3" href="https://jira.bradesco.com.br:8443/browse/GEPLF-11460">
+        Implementar Gestão de Taxonomia de Documentos (Criação e Manutenção de Telas)
+    </a>
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Pontos de Função:</b></td>
+                <td id="customfield_18100-6643288-value" class="value" bgcolor="#ffffff" width="80%">    5,52
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Sprint:</b></td>
+                <td id="customfield_10100-6643288-value" class="value" bgcolor="#ffffff" width="80%">Mongois-RT3 | 2026 -S6</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Team:</b></td>
+                <td id="customfield_10401-6643288-value" class="value" bgcolor="#ffffff" width="80%">                MONGOIS
+    </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Pontos de Função (Métricas):</b></td>
+                <td id="customfield_12318-6643288-value" class="value" bgcolor="#ffffff" width="80%">    5,52
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Mínimo de Testes:</b></td>
+                <td id="customfield_22100-6643288-value" class="value" bgcolor="#ffffff" width="80%">
+        1
+
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Requirement Status:</b></td>
+                <td id="customfield_19221-6643288-value" class="value" bgcolor="#ffffff" width="80%">	<div class="requirement-status-value detail"><div class="requirement-status-bar status-uncovered" title="UNCOVERED"><p class="raven-truncate">UNCOVERED</p></div></div>
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Avaliação BIA Tech:</b></td>
+                <td id="customfield_22300-6643288-value" class="value" bgcolor="#ffffff" width="80%">    10
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Métrica BIA Tech:</b></td>
+                <td id="customfield_22301-6643288-value" class="value" bgcolor="#ffffff" width="80%">    5,52
+</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Usou BIA Tech?:</b></td>
+                <td id="customfield_23900-6643288-value" class="value" bgcolor="#ffffff" width="80%">    Não
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descrição</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Como <span class="error">&#91;Persona/Ator&#93;</span>:</b></p>
+
+<p>Eu, como Gestor de Conteúdo da plataforma PGDC,</p>
+
+<p><b>Quero <span class="error">&#91;Necessidade/Ação&#93;</span>:</b></p>
+
+<p>Criar uma interface para parametrização dos ICORs utilizados na gestão de conteúdo, permitindo cadastrar, consultar, alterar, ativar e inativar os códigos e respectivos metadados associados à taxonomia documental de forma centralizada,</p>
+
+<p><b>Para <span class="error">&#91;Objetivo/Funcionalidade&#93;</span>:</b></p>
+
+<p>Garantir a administração centralizada dos ICORs utilizados na taxonomia documental, possibilitando sua associação aos processos, produtos, categorias e demais estruturas de classificação de documentos, assegurando governança e padronização das informações.</p>
+
+<p><b>Critérios de aceite</b></p>
+<ul>
+	<li>Disponibilizar tela para consulta dos ICORs cadastrados.</li>
+	<li>Permitir cadastro de novos ICORs.</li>
+	<li>Permitir edição dos ICORs existentes.</li>
+	<li>Permitir ativação e inativação de ICORs.</li>
+	<li>Exibir listagem com código ICOR, descrição, status e data da última atualização.</li>
+	<li>Permitir pesquisa por código ICOR, descrição e status.</li>
+	<li>Validar preenchimento dos campos obrigatórios.</li>
+	<li>Exibir mensagens de sucesso ou erro conforme o resultado da operação.</li>
+	<li>Registrar histórico de auditoria das inclusões, alterações e inativações.</li>
+	<li>Garantir acesso apenas para usuários autorizados.</li>
+	<li>Disponibilizar seleção dos ICORs ativos para utilização nas demais parametrizações da taxonomia.</li>
+</ul>
+
+
+<p><b>Regras técnicas</b></p>
+<ul>
+	<li>Desenvolver a interface seguindo o padrão visual corporativo da plataforma.</li>
+	<li>Integrar a tela aos serviços de consulta e manutenção de ICORs.</li>
+	<li>Consumir APIs de consulta e manutenção de ICORs.</li>
+	<li>Implementar validações de frontend e backend.</li>
+	<li>Utilizar APIs REST padronizadas para operações de CRUD.</li>
+	<li>Implementar controle de acesso baseado em perfis e permissões.</li>
+	<li>Registrar logs técnicos e trilha de auditoria das operações.</li>
+	<li>Disponibilizar paginação, ordenação e filtros na consulta.</li>
+	<li>Garantir atualização imediata das parametrizações para utilização nas demais funcionalidades da</li>
+	<li>Gestão de Conteúdo.</li>
+	<li>Assegurar a integridade referencial dos ICORs vinculados às entidades da taxonomia.</li>
+</ul>
+
+
+<p><b>Regras de Negócio</b></p>
+<ul>
+	<li>Cada ICOR deve possuir um identificador único.</li>
+	<li>Não permitir cadastro de ICOR com código já existente.</li>
+	<li>O código ICOR é obrigatório e deverá seguir o padrão definido pelo negócio.</li>
+	<li>Apenas usuários autorizados poderão incluir, alterar ou inativar ICORs.</li>
+	<li>ICORs inativados não poderão ser utilizados em novas associações da taxonomia documental.</li>
+	<li>ICORs já vinculados a documentos, produtos, processos ou categorias não poderão ser excluídos fisicamente, apenas inativados.</li>
+	<li>Toda alteração deve registrar usuário, data e hora para fins de auditoria.</li>
+	<li>Somente ICORs com status ativo deverão ser apresentados para seleção nas demais parametrizações da Gestão de Conteúdo.</li>
+	<li>A parametrização dos ICORs deverá servir como referência para classificação, indexação e organização documental dentro da plataforma.</li>
+</ul>
+
+
+<p><b>Riscos e Dependências</b></p>
+
+<p><font color="#ff0000"><em>Não há riscos e dependências</em> </font></p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Comentários</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%" class="grid" style="margin: 0;">
+                <tr id="comment-header-10320220"><td bgcolor="#f0f0f0">
+            Comentado por  
+                                                        <a class="user-hover" rel="PUSRBIATDVOP" id="word_commented_PUSRBIATDVOP" href="https://jira.bradesco.com.br:8443/secure/ViewProfile.jspa?name=PUSRBIATDVOP">PUSRBIATDVOP</a>
+                                        <font size="-2">
+            [
+                <font color="#336699">08/jul/26</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-10320220"><td bgcolor="#ffffff">
+            <div class="panel" style="border-width: 1px;"><div class="panelHeader" style="border-bottom-width: 1px;"><b>História avaliada pela BIA Tech</b></div><div class="panelContent">
+<div class='table-wrap'>
+<table class='confluenceTable'><tbody>
+<tr>
+<td class='confluenceTd'> <b>Nota de avaliação</b> </td>
+<td class='confluenceTd'>10.0 </td>
+</tr>
+<tr>
+<td class='confluenceTd'> <b>Usuário solicitante</b> </td>
+<td class='confluenceTd'>I370357 - ANA CAROLINA FERNANDES DOS ANJOS </td>
+</tr>
+</tbody></table>
+</div>
+</div></div>
+        </td></tr>
+                <tr id="comment-header-10320227"><td bgcolor="#f0f0f0">
+            Comentado por  
+                                                        <a class="user-hover" rel="PUSRBIATDVOP" id="word_commented_PUSRBIATDVOP" href="https://jira.bradesco.com.br:8443/secure/ViewProfile.jspa?name=PUSRBIATDVOP">PUSRBIATDVOP</a>
+                                        <font size="-2">
+            [
+                <font color="#336699">08/jul/26</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-10320227"><td bgcolor="#ffffff">
+            <div class="panel" style="border-width: 1px;"><div class="panelHeader" style="border-bottom-width: 1px;"><b>História metrificada pela BIA Tech</b></div><div class="panelContent">
+<div class='table-wrap'>
+<table class='confluenceTable'><tbody>
+<tr>
+<td class='confluenceTd'> <b>Usuário solicitante</b> </td>
+<td class='confluenceTd'>I370357 - ANA CAROLINA FERNANDES DOS ANJOS </td>
+</tr>
+<tr>
+<td class='confluenceTd'> <b>Nota de metrificação</b> </td>
+<td class='confluenceTd'>5.52 </td>
+</tr>
+</tbody></table>
+</div>
+</div></div>
+<div class='table-wrap'>
+<table class='confluenceTable'><tbody>
+<tr>
+<td class='confluenceTd'><b>Itens de escopo</b></td>
+<td class='confluenceTd'><b>Tipificação</b></td>
+<td class='confluenceTd'><b>Desenvolvimento</b></td>
+<td class='confluenceTd'><b>Diretriz</b></td>
+<td class='confluenceTd'><b>Justificativa</b></td>
+<td class='confluenceTd'><b>Pontos</b></td>
+</tr>
+<tr>
+<td class='confluenceTd'>Parametrização e Administração Centralizada de ICORs</td>
+<td class='confluenceTd'>Funcionalidade</td>
+<td class='confluenceTd'>Novo</td>
+<td class='confluenceTd'>N/A</td>
+<td class='confluenceTd'>N/A</td>
+<td class='confluenceTd'>5.52 </td>
+</tr>
+<tr>
+<td class='confluenceTd'>&nbsp;</td>
+<td class='confluenceTd'>&nbsp;</td>
+<td class='confluenceTd'>&nbsp;</td>
+<td class='confluenceTd'>&nbsp;</td>
+<td class='confluenceTd'><b>Valor total</b></td>
+<td class='confluenceTd'>5.52 </td>
+</tr>
+</tbody></table>
+</div>
+
+        </td></tr>
+            </table>
+Gerado em Wed Jul 29 16:53:28 BRT 2026 por ANTONIO JOAO SCHWARTZ SOARES usando Jira 8.20.11#820011-sha1:0629dd8d260e3954ece49053e565d01dabe11609.
+
+</body>
+</html>

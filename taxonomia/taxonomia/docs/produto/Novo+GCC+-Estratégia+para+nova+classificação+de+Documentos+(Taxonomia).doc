@@ -1,0 +1,1294 @@
+Date: Thu, 6 Aug 2026 14:00:58 -0300 (BRT)
+Message-ID: <1128074880.2401.1786035658498@ctislxprconf03.producao.ibm.cloud>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_2400_594993808.1786035658497"
+
+------=_Part_2400_594993808.1786035658497
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Novo GCC -Estrat=C3=A9gia para nova classifica=C3=A7=C3=A3o de D=
+ocumentos (Taxonomia)</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: #fff !important;
+        color: #000 !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: #000;
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Novo GCC -Estrat=C3=A9gia para nova classifica=C3=A7=C3=A3o de Docu=
+mentos (Taxonomia)</h1>
+    <div class=3D"Section1">
+        <p><strong><span class=3D"NormalTextRun SCXW256475711 BCX8" style=
+=3D"color: rgb(0,0,0);">Introdu=C3=A7=C3=A3o:</span></strong></p>
+<p><span>A efic=C3=A1cia de um sistema de Gerenciamento de Conte=C3=BAdo Em=
+presarial (ECM) reside fundamentalmente na sua capacidade de organizar e cl=
+assificar documentos de forma l=C3=B3gica e acess=C3=ADvel.&nbsp;</span><sp=
+an>&nbsp;</span></p>
+<p><span>Este documento&nbsp;detalha a estrat=C3=A9gia de classifica=C3=A7=
+=C3=A3o de documentos a ser implementada na solu=C3=A7=C3=A3o ECM baseada e=
+m&nbsp;metadados, com o objetivo de categorizar os documentos em tr=C3=AAs =
+tipos principais:&nbsp;</span><strong><span>documentos pessoais, documentos=
+ de neg=C3=B3cio e documentos da organiza=C3=A7=C3=A3o</span></strong><span=
+>.&nbsp;</span><span>&nbsp;</span></p>
+<p><span>Para garantir a efic=C3=A1cia de um Sistema de Gerenciamento de Co=
+nte=C3=BAdo Empresarial (ECM), =C3=A9 essencial implementar a taxonomia cor=
+porativa de conte=C3=BAdo. Trata</span><span>=E2=80=91</span><span>se de um=
+ vocabul=C3=A1rio controlado, estruturado para mapear conceitos dentro de u=
+ma institui=C3=A7=C3=A3o, =C3=A1rea ou dom=C3=ADnio do conhecimento. A taxo=
+nomia possibilita a correta classifica=C3=A7=C3=A3o dos documentos, facilit=
+a a recupera=C3=A7=C3=A3o das informa=C3=A7=C3=B5es e reduz ambiguidades ao=
+ padronizar termos e significados.</span><span>&nbsp;</span></p>
+<p><span>Este documento detalha a estrat=C3=A9gia de implementa=C3=A7=C3=A3=
+o da taxonomia corporativa no Banco Bradesco, baseada em metadados e tr=C3=
+=AAs categorias principais:&nbsp;</span><strong><span>documentos pessoais, =
+documentos de neg=C3=B3cio e documentos da organiza=C3=A7=C3=A3o</span></st=
+rong><span>.</span></p>
+<p><span class=3D"TextRun SCXW12720426 BCX8" style=3D"color: rgb(0,0,0);"><=
+span class=3D"NormalTextRun SCXW12720426 BCX8">A classifica=C3=A7=C3=A3o se=
+</span><span class=3D"NormalTextRun SCXW12720426 BCX8">r=C3=A1</span><span =
+class=3D"NormalTextRun SCXW12720426 BCX8"><span>&nbsp;</span>basea</span><s=
+pan class=3D"NormalTextRun SCXW12720426 BCX8">da<span>&nbsp;</span></span><=
+span class=3D"NormalTextRun SCXW12720426 BCX8">primordialmente nos metadado=
+s fornecidos durante a ingest=C3=A3o, como<span>&nbsp;</span></span><span c=
+lass=3D"NormalTextRun SCXW12720426 BCX8">Produto (ID_</span><span class=3D"=
+NormalTextRun SCXW12720426 BCX8">PRODUTO)</span><span class=3D"NormalTextRu=
+n SCXW12720426 BCX8">,</span><span class=3D"NormalTextRun SCXW12720426 BCX8=
+"><span>&nbsp;</span>Processo</span><span class=3D"NormalTextRun SCXW127204=
+26 BCX8"><span>&nbsp;</span>(C=C3=93D_PROCESSO)</span><span class=3D"Normal=
+TextRun SCXW12720426 BCX8">, Icor</span><span class=3D"NormalTextRun SCXW12=
+720426 BCX8"><span>&nbsp;</span>(ICOR do Documento)</span><span class=3D"No=
+rmalTextRun SCXW12720426 BCX8"><span>&nbsp;</span>e identifica=C3=A7=C3=A3o=
+ do cliente (</span><span class=3D"NormalTextRun SCXW12720426 BCX8">ID_CLIE=
+NTE</span><span class=3D"NormalTextRun SCXW12720426 BCX8">), al=C3=A9m de c=
+onsiderar, quando dispon=C3=ADvel e relevante, o tipo de documento ou infor=
+ma=C3=A7=C3=B5es extra=C3=ADdas de seu nome ou conte=C3=BAdo.</span></span>=
+<span class=3D"EOP Selected SCXW12720426 BCX8" style=3D"color: rgb(0,0,0);"=
+>&nbsp;</span></p>
+<p><br></p>
+<p><strong><span class=3D"EOP Selected SCXW12720426 BCX8" style=3D"color: r=
+gb(0,0,0);"><span class=3D"TextRun SCXW220122255 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"NormalTextRun SCXW220122255 BCX8">Categorias de Doc=
+umentos:</span></span></span></strong></p>
+<p><span>A estrutura de classifica=C3=A7=C3=A3o proposta visa a segmentar o=
+s documentos de maneira intuitiva e funcional, facilitando a recupera=C3=A7=
+=C3=A3o, o gerenciamento de acesso e o cumprimento de pol=C3=ADticas de ret=
+en=C3=A7=C3=A3o e compliance.</span><span>&nbsp;</span></p>
+<p><span>Pilar fundante que agrupa conjuntos de campos, =C3=A1reas ou temas=
+ similares, e que pode ser segmentado em diversas esp=C3=A9cies e tipos doc=
+umentais.</span><span>&nbsp;</span></p>
+<p><br></p>
+<p><strong><span class=3D"TextRun SCXW138471538 BCX8" style=3D"color: rgb(0=
+,0,0);"><span class=3D"NormalTextRun SCXW138471538 BCX8">Documentos Pessoai=
+s</span></span></strong></p>
+<p><span><span class=3D"TextRun SCXW138471538 BCX8" style=3D"color: rgb(0,0=
+,0);"><span class=3D"NormalTextRun SCXW138471538 BCX8"><span class=3D"TextR=
+un SCXW80776330 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTex=
+tRun SCXW80776330 BCX8">Os documentos pessoais s=C3=A3o aqueles intrinsecam=
+ente ligados a um indiv=C3=ADduo espec=C3=ADfico, geralmente um cliente da =
+organiza=C3=A7=C3=A3o. A identifica=C3=A7=C3=A3o desta categoria se dar=C3=
+=A1 pela forte vincula=C3=A7=C3=A3o do documento a um&nbsp;</span><span cla=
+ss=3D"NormalTextRun SCXW80776330 BCX8">id_cliente</span><span class=3D"Norm=
+alTextRun SCXW80776330 BCX8">. Estes documentos cont=C3=AAm informa=C3=A7=
+=C3=B5es privadas e sens=C3=ADveis do titular. A l=C3=B3gica de classifica=
+=C3=A7=C3=A3o para esta categoria considerar=C3=A1 a presen=C3=A7a e a unic=
+idade do&nbsp;</span><span class=3D"NormalTextRun SCXW80776330 BCX8">id_cli=
+ente</span><span class=3D"NormalTextRun SCXW80776330 BCX8">&nbsp;como fator=
+ prim=C3=A1rio. Por exemplo, um documento que possua um&nbsp;</span><span c=
+lass=3D"NormalTextRun SCXW80776330 BCX8">id_cliente</span><span class=3D"No=
+rmalTextRun SCXW80776330 BCX8">&nbsp;preenchido e que, pela sua natureza (i=
+nferida, por exemplo, a partir de um metadado adicional como&nbsp;</span><s=
+pan class=3D"NormalTextRun SCXW80776330 BCX8">tipo_documento</span><span cl=
+ass=3D"NormalTextRun SCXW80776330 BCX8">&nbsp;indicando "RG", "CPF", "Compr=
+ovante de Resid=C3=AAncia") seja claramente de =C3=A2mbito individual, ser=
+=C3=A1 classificado como pessoal. Se um documento estiver associado a uma c=
+onta espec=C3=ADfica que, por sua vez, pertence a um =C3=BAnico&nbsp;</span=
+><span class=3D"NormalTextRun SCXW80776330 BCX8">id_cliente</span><span cla=
+ss=3D"NormalTextRun SCXW80776330 BCX8">, isso refor=C3=A7aria a classifica=
+=C3=A7=C3=A3o como pessoal. A aus=C3=AAncia de uma&nbsp;</span><span class=
+=3D"NormalTextRun SCXW80776330 BCX8">ag=C3=AAncia</span><span class=3D"Norm=
+alTextRun SCXW80776330 BCX8">&nbsp;ou a presen=C3=A7a de uma&nbsp;</span><s=
+pan class=3D"NormalTextRun SCXW80776330 BCX8">ag=C3=AAncia</span><span clas=
+s=3D"NormalTextRun SCXW80776330 BCX8">&nbsp;que n=C3=A3o denote um contexto=
+ corporativo amplo tamb=C3=A9m pode ser um indicador. O crucial =C3=A9 a re=
+la=C3=A7=C3=A3o direta e inequ=C3=ADvoca com a pessoa f=C3=ADsica do client=
+e.</span></span><span class=3D"EOP Selected SCXW80776330 BCX8" style=3D"col=
+or: rgb(0,0,0);">&nbsp;</span></span></span></span></p>
+<p><span>A categoria Documentos Pessoais abrange documentos&nbsp;de&nbsp;cl=
+ientes do Bradesco,&nbsp;n=C3=A3o importando o fato de serem, ou n=C3=A3o, =
+correntistas da Institui=C3=A7=C3=A3o.&nbsp;Nessa categoria, s=C3=A3o class=
+ificados documentos tanto de Pessoas F=C3=ADsicas quanto de Pessoas Jur=C3=
+=ADdicas.&nbsp;Contudo, optou</span><span>=E2=80=91</span><span>se por n=C3=
+=A3o segmentar&nbsp;os conte=C3=BAdos&nbsp;por tipo de pessoa, pois essa di=
+vis=C3=A3o resultaria em duplicidade de informa=C3=A7=C3=B5es relacionadas =
+a documentos de identifica=C3=A7=C3=A3o e de representa=C3=A7=C3=A3o.&nbsp;=
+Buscou-se, com esta&nbsp;categoria,&nbsp;possibilitar&nbsp;o reuso de tais =
+informa=C3=A7=C3=B5es, entendendo que estas permeiam praticamente&nbsp;em t=
+odos os processos do Bradesco.</span><span>&nbsp;</span></p>
+<p><span>A identifica=C3=A7=C3=A3o dessa categoria se dar=C3=A1 pelo v=C3=
+=ADnculo de um documento a um&nbsp;id_cliente, que dever=C3=A1 ter sua unic=
+idade garantida. Por exemplo, um documento que possua um&nbsp;id_cliente&nb=
+sp;preenchido e que, pela sua caracter=C3=ADstica seja claramente de =C3=A2=
+mbito individual de uma pessoa,&nbsp;seja ela f=C3=ADsica ou jur=C3=ADdica,=
+&nbsp;ser=C3=A1 classificado como Documento Pessoal.</span></p>
+<p><br></p>
+<p><strong><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,=
+0,0);"><span class=3D"NormalTextRun SCXW47599111 BCX8">Documentos de Neg=C3=
+=B3cio</span></span></strong></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"NormalTextRun SCXW109079454 BCX8" style=3D"color: rgb(0=
+,0,0);">Os documentos de neg=C3=B3cio referem-se =C3=A0queles gerados ou re=
+cebidos no contexto das intera=C3=A7=C3=B5es comerciais e operacionais entr=
+e a organiza=C3=A7=C3=A3o e seus clientes, ou entre&nbsp;</span><span class=
+=3D"NormalTextRun SCXW109079454 BCX8" style=3D"color: rgb(0,0,0);">diferent=
+es =C3=A1reas da pr=C3=B3pria organiza=C3=A7=C3=A3o relacionadas a um produ=
+to, servi=C3=A7o ou transa=C3=A7=C3=A3o </span><span class=3D"TextRun SCXW2=
+00828756 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SC=
+XW200828756 BCX8">espec=C3=ADfica. Estes documentos s=C3=A3o vitais para o =
+funcionamento das atividades empresariais.&nbsp;</span></span><span class=
+=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></spa=
+n></span></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);"><s=
+pan class=3D"TextRun SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);"><span=
+ class=3D"NormalTextRun SCXW183143665 BCX8">A classifica=C3=A7=C3=A3o como =
+"documento de neg=C3=B3cio" ocorrer=C3=A1 quando o documento estiver associ=
+ado a um&nbsp;</span><span class=3D"NormalTextRun SCXW183143665 BCX8">id_cl=
+iente</span><span class=3D"NormalTextRun SCXW183143665 BCX8">&nbsp;e, adici=
+onalmente, a um</span><span class=3D"NormalTextRun SCXW183143665 BCX8">&nbs=
+p;produ</span><span class=3D"NormalTextRun SCXW183143665 BCX8">to e a um pr=
+ocesso, caso seja um correntista, ter=C3=A1 uma</span><span class=3D"Normal=
+TextRun SCXW183143665 BCX8">&nbsp;conta e/ou&nbsp;</span><span class=3D"Nor=
+malTextRun SCXW183143665 BCX8">ag=C3=AAncia</span><span class=3D"NormalText=
+Run SCXW183143665 BCX8">&nbsp;que indiquem uma rela=C3=A7=C3=A3o transacion=
+al ou de servi=C3=A7o. Por exemplo, um&nbsp;</span><span class=3D"NormalTex=
+tRun SCXW183143665 BCX8">contrato de</span><span class=3D"NormalTextRun SCX=
+W183143665 BCX8">&nbsp;servi=C3=A7os financeiros vinculado a um&nbsp;</span=
+><span class=3D"NormalTextRun SCXW183143665 BCX8">id_cliente</span><span cl=
+ass=3D"NormalTextRun SCXW183143665 BCX8">&nbsp;e a um n=C3=BAmero de conta =
+espec=C3=ADfico seria um documento de neg=C3=B3cio. A presen=C3=A7a conjunt=
+a de&nbsp;</span><span class=3D"NormalTextRun SCXW183143665 BCX8">id_client=
+e</span><span class=3D"NormalTextRun SCXW183143665 BCX8">, conta e&nbsp;</s=
+pan><span class=3D"NormalTextRun SCXW183143665 BCX8">ag=C3=AAncia</span><sp=
+an class=3D"NormalTextRun SCXW183143665 BCX8">&nbsp;=C3=A9 um forte indicat=
+ivo. Mesmo que um documento tenha um&nbsp;</span><span class=3D"NormalTextR=
+un SCXW183143665 BCX8">id_cliente</span><span class=3D"NormalTextRun SCXW18=
+3143665 BCX8">, se ele estiver claramente relacionado a um produto, servi=
+=C3=A7o ou processo de neg=C3=B3cio (por exemplo, uma ap=C3=B3lice de segur=
+o, um formul=C3=A1rio de solicita=C3=A7=C3=A3o de cr=C3=A9dito), ele ser=C3=
+=A1 classificado como de neg=C3=B3cio. A distin=C3=A7=C3=A3o para documento=
+s pessoais se d=C3=A1 pelo contexto: enquanto o pessoal =C3=A9 sobre a iden=
+tidade e dados do indiv=C3=ADduo, o de neg=C3=B3cio =C3=A9 sobre a rela=C3=
+=A7=C3=A3o comercial ou de servi=C3=A7o dele com&nbsp;</span><span class=3D=
+"NormalTextRun SCXW183143665 BCX8">o Banco Bradesco</span><span class=3D"No=
+rmalTextRun SCXW183143665 BCX8">.</span></span><span class=3D"EOP Selected =
+SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></span></span=
+></span></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);"><s=
+pan class=3D"EOP Selected SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);">=
+<span class=3D"TextRun Highlight SCXW90102602 BCX8" style=3D"color: rgb(0,0=
+,0);"><span class=3D"NormalTextRun SCXW90102602 BCX8">Nessa categoria tamb=
+=C3=A9m podem estar inclu=C3=ADdos documentos que n=C3=A3o foram produzidos=
+ diretamente pelo Banco, mas que integram seus processos de neg=C3=B3cio e =
+oferecem suporte =C3=A0 contrata=C3=A7=C3=A3o de produtos e/ou servi=C3=A7o=
+s. Nesses casos, devem ser classificados como Documento de Apoio ao Neg=C3=
+=B3cio, e seu armazenamento deve estar vinculado a um ou mais documentos or=
+iginados pela pr=C3=B3pria Institui=C3=A7=C3=A3o.</span></span><span class=
+=3D"EOP SCXW90102602 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></span=
+></span></span></span></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);"><s=
+pan class=3D"EOP Selected SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);">=
+<span class=3D"EOP SCXW90102602 BCX8" style=3D"color: rgb(0,0,0);"><span cl=
+ass=3D"TextRun Highlight SCXW182535573 BCX8" style=3D"color: rgb(0,0,0);"><=
+span class=3D"NormalTextRun SCXW182535573 BCX8">A classifica=C3=A7=C3=A3o&n=
+bsp;</span><span class=3D"NormalTextRun SCXW182535573 BCX8">do documento ne=
+sta categoria</span><span class=3D"NormalTextRun SCXW182535573 BCX8">&nbsp;=
+ocorrer=C3=A1 quando o documento estiver associado a um&nbsp;</span><span c=
+lass=3D"NormalTextRun SCXW182535573 BCX8">id_cliente</span><span class=3D"N=
+ormalTextRun SCXW182535573 BCX8">&nbsp;e, adicionalmente, a um produto e/ou=
+ um processo. Caso seja um correntista, ter=C3=A1 uma conta e/ou ag=C3=AAnc=
+ia que indiquem uma rela=C3=A7=C3=A3o transacional ou de servi=C3=A7o. Por =
+exemplo, um contrato de servi=C3=A7os financeiros vinculado a um&nbsp;</spa=
+n><span class=3D"NormalTextRun SCXW182535573 BCX8">id_cliente</span><span c=
+lass=3D"NormalTextRun SCXW182535573 BCX8">&nbsp;e a um n=C3=BAmero de conta=
+ espec=C3=ADfico seria um documento de neg=C3=B3cio.&nbsp;</span></span></s=
+pan></span></span></span></span></p>
+<p><br></p>
+<p><strong><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,=
+0,0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);">=
+<span class=3D"EOP Selected SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);=
+"><span class=3D"EOP SCXW90102602 BCX8" style=3D"color: rgb(0,0,0);"><span =
+class=3D"EOP Selected SCXW182535573 BCX8" style=3D"color: rgb(0,0,0);"><spa=
+n class=3D"TextRun SCXW86741039 BCX8" style=3D"color: rgb(0,0,0);"><span cl=
+ass=3D"NormalTextRun SCXW86741039 BCX8">Documentos da Organiza=C3=A7=C3=A3o=
+</span></span></span></span></span></span></span></strong></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);"><s=
+pan class=3D"EOP Selected SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);">=
+<span class=3D"EOP SCXW90102602 BCX8" style=3D"color: rgb(0,0,0);"><span cl=
+ass=3D"EOP Selected SCXW182535573 BCX8" style=3D"color: rgb(0,0,0);"><span =
+class=3D"TextRun SCXW59044567 BCX8" style=3D"color: rgb(0,0,0);"><span clas=
+s=3D"NormalTextRun SCXW59044567 BCX8">Os documentos da organiza=C3=A7=C3=A3=
+o s=C3=A3o aqueles de natureza corporativa, administrativa, regulat=C3=B3ri=
+a ou operacional interna, que n=C3=A3o est=C3=A3o diretamente vinculados a =
+um cliente ou a uma transa=C3=A7=C3=A3o de neg=C3=B3cio espec=C3=ADfica com=
+ um cliente. Podem incluir pol=C3=ADticas internas, <span class=3D"TextRun =
+SCXW26646967 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRu=
+n SCXW26646967 BCX8">procedimentos operacionais padr=C3=A3o, relat=C3=B3rio=
+s financeiros consolidados, manuais de treinamento, comunicados internos, d=
+ocumentos de planejamento estrat=C3=A9gico, entre outros. A classifica=C3=
+=A7=C3=A3o nesta categoria geralmente se dar=C3=A1 pela aus=C3=AAncia de me=
+tadados como&nbsp;</span><span class=3D"NormalTextRun SCXW26646967 BCX8">id=
+_cliente</span><span class=3D"NormalTextRun SCXW26646967 BCX8">&nbsp;e cont=
+a espec=C3=ADficos de um cliente. Se um documento possuir apenas uma&nbsp;<=
+/span><span class=3D"NormalTextRun SCXW26646967 BCX8">ag=C3=AAncia</span><s=
+pan class=3D"NormalTextRun SCXW26646967 BCX8">&nbsp;ou jun=C3=A7=C3=A3o de =
+departamento</span><span class=3D"NormalTextRun SCXW26646967 BCX8">&nbsp;(i=
+ndicando um departamento ou setor) mas nenhum&nbsp;</span><span class=3D"No=
+rmalTextRun SCXW26646967 BCX8">id_cliente</span><span class=3D"NormalTextRu=
+n SCXW26646967 BCX8">&nbsp;ou conta individual, ele tende a ser um document=
+o da organiza=C3=A7=C3=A3o. Documentos que, por sua natureza (identificada =
+pelo&nbsp;</span><span class=3D"NormalTextRun SCXW26646967 BCX8">tipo_docum=
+ento</span><span class=3D"NormalTextRun SCXW26646967 BCX8">&nbsp;ou nome), =
+s=C3=A3o claramente de uso interno ou geral da empresa, como "Pol=C3=ADtica=
+ de Seguran=C3=A7a da Informa=C3=A7=C3=A3o" ou "Relat=C3=B3rio Anual da Dir=
+etoria", ser=C3=A3o classificados aqui. O escopo desses documentos =C3=A9 a=
+ empresa como um todo ou suas unidades funcionais, e n=C3=A3o o relacioname=
+nto individual com clientes.</span></span><span class=3D"EOP SCXW26646967 B=
+CX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></span></span></span></span>=
+</span></span></span></span></p>
+<p><span>A categoria Documentos da Organiza=C3=A7=C3=A3o refere</span><span=
+>=E2=80=91</span><span>se =C3=A0s atividades</span><span>=E2=80=91</span><s=
+pan>meio do Banco, aquelas que d=C3=A3o suporte =C3=A0 execu=C3=A7=C3=A3o d=
+as atividades</span><span>=E2=80=91</span><span>fim e viabilizam o alcance =
+dos objetivos institucionais. Nessa categoria s=C3=A3o classificados docume=
+ntos de natureza administrativa, jur=C3=ADdica, atos normativos que regem a=
+ Institui=C3=A7=C3=A3o, registros relacionados =C3=A0 gest=C3=A3o de pessoa=
+s e documentos que formalizam a ado=C3=A7=C3=A3o de inova=C3=A7=C3=B5es ou =
+novas pr=C3=A1ticas em modelos de neg=C3=B3cio.</span><span>&nbsp;</span></=
+p>
+<p><span>A classifica=C3=A7=C3=A3o nesta categoria ocorrer=C3=A1 pela aus=
+=C3=AAncia de metadados como&nbsp;id_cliente&nbsp;e conta espec=C3=ADficos =
+de um cliente.&nbsp; Por exemplo, se um documento possuir apenas uma ag=C3=
+=AAncia ou jun=C3=A7=C3=A3o de departamento (indicando um departamento ou s=
+etor) mas nenhum&nbsp;id_cliente&nbsp;ou conta individual, ele tende a ser =
+um documento da organiza=C3=A7=C3=A3o.&nbsp;</span><span>&nbsp;</span></p>
+<p><span>Documentos que, por sua caracter=C3=ADstica, s=C3=A3o claramente d=
+e uso interno ou geral da empresa e sem v=C3=ADnculo com os clientes finais=
+, devem ser classificados nessa categoria.</span><span>&nbsp;</span></p>
+<p><br></p>
+<p><strong><span class=3D"TextRun Highlight SCXW149355001 BCX8" style=3D"co=
+lor: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW149355001 BCX8">Padroniz=
+a=C3=A7=C3=A3o da Taxonomia</span></span></strong></p>
+<ul style=3D"list-style-type: square;">
+<li><u><span class=3D"TextRun Highlight SCXW67284556 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"NormalTextRun SCXW67284556 BCX8">Uso do plural =
+e do singular</span></span></u></li>
+</ul>
+<p><span>Categorias: Devem refletir a opera=C3=A7=C3=A3o dentro da institui=
+=C3=A7=C3=A3o. Dessa forma, podem ora aparecer no singular (maior parte dos=
+ casos) ora no plural.</span><span>&nbsp;</span></p>
+<p><span>Tipos documentais: sempre no singular.</span><span>&nbsp;</span></=
+p>
+<p><br></p>
+<p><u><span class=3D"TextRun Highlight SCXW112908292 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"NormalTextRun SCXW112908292 BCX8">Uso de mai=C3=
+=BAsculas e min=C3=BAsculas:&nbsp;</span></span></u></p>
+<p><span>Categorias: todas as iniciais em letras mai=C3=BAsculas.</span><sp=
+an>&nbsp;</span></p>
+<p><span>Tipos documentais: todas as iniciais em letras mai=C3=BAsculas.</s=
+pan></p>
+<p><br></p>
+<p><u><span class=3D"TextRun Highlight SCXW255549396 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"NormalTextRun SCXW255549396 BCX8">Uso de siglas=
+</span></span></u></p>
+<p><span><span class=3D"TextRun Highlight SCXW255549396 BCX8" style=3D"colo=
+r: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW49022097 BCX8" style=
+=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW49022097 BCX8">Sig=
+las devem ser sempre evitadas. Por=C3=A9m, h=C3=A1 casos de abrevia=C3=A7=
+=C3=B5es que s=C3=A3o consagradas nacionalmente. =C3=89 o caso de documento=
+s de identifica=C3=A7=C3=A3o:&nbsp;</span></span><span class=3D"EOP Selecte=
+d SCXW49022097 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></span></spa=
+n></p>
+<ul style=3D"list-style-type: square;">
+<li><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"NormalTextRun SCXW50627058 BCX8">CNH =E2=80=93 Car=
+teira Nacional de Habilita=C3=A7=C3=A3o</span></span></li>
+<li><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW169387134 BCX8" style=3D"col=
+or: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW169387134 BCX8">CNPJ =E2=
+=80=93 Cadastro Nacional de Pessoa Jur=C3=ADdica&nbsp;</span></span></span>=
+</li>
+<li><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW169387134 BCX8" style=3D"col=
+or: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW140319670 BCX8" style=
+=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW140319670 BCX8">CP=
+F =E2=80=93 Cadastro de Pessoa F=C3=ADsica&nbsp;&nbsp;</span></span><span c=
+lass=3D"EOP SCXW140319670 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span><=
+/span></span></li>
+<li><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW169387134 BCX8" style=3D"col=
+or: rgb(0,0,0);"><span class=3D"EOP SCXW140319670 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW2619753 BCX8" style=3D"color=
+: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW2619753 BCX8">RG =E2=80=93 =
+Registro Geral&nbsp;&nbsp;</span></span></span></span></span></li>
+<li><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW169387134 BCX8" style=3D"col=
+or: rgb(0,0,0);"><span class=3D"EOP SCXW140319670 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW2619753 BCX8" style=3D"color=
+: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW61848650 BCX8" style=3D=
+"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW61848650 BCX8">RNE =
+=E2=80=93 Registro Nacional de Estrangeiros</span></span></span></span></sp=
+an></span></li>
+</ul>
+<p><span class=3D"TextRun Highlight SCXW50627058 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"TextRun Highlight SCXW169387134 BCX8" style=3D"colo=
+r: rgb(0,0,0);"><span class=3D"EOP SCXW140319670 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"TextRun Highlight SCXW2619753 BCX8" style=3D"color:=
+ rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW61848650 BCX8" style=3D"=
+color: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW166271219 BCX8" st=
+yle=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW166271219 BCX8"=
+>E =C3=A9 tamb=C3=A9m o caso das siglas decorrentes desses documentos, a sa=
+ber:</span></span></span></span></span></span></span></p>
+<ul style=3D"list-style-type: square;">
+<li><span class=3D"TextRun Highlight SCXW119237628 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"NormalTextRun SCXW119237628 BCX8"> PF =E2=80=93 P=
+essoa F=C3=ADsica</span></span></li>
+<li><span class=3D"TextRun Highlight SCXW119237628 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"TextRun Highlight SCXW253961547 BCX8" style=3D"co=
+lor: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW253961547 BCX8">PJ =E2=
+=80=93 Pessoa Jur=C3=ADdica</span></span></span></li>
+</ul>
+<p><span class=3D"TextRun Highlight SCXW119237628 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun Highlight SCXW253961547 BCX8" style=3D"col=
+or: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW46966842 BCX8" style=
+=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW46966842 BCX8">As =
+demais devem ser vetadas ou utilizadas em car=C3=A1ter de exce=C3=A7=C3=A3o=
+ se conhecida por todos os membros da Organiza=C3=A7=C3=A3o.</span></span><=
+span class=3D"EOP Selected SCXW46966842 BCX8" style=3D"color: rgb(0,0,0);">=
+&nbsp;</span></span></span></p>
+<p><br></p>
+<p><u><span class=3D"TextRun Highlight SCXW119237628 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW253961547 BCX8" style=3D"=
+color: rgb(0,0,0);"><span class=3D"EOP Selected SCXW46966842 BCX8" style=3D=
+"color: rgb(0,0,0);"><span class=3D"TextRun Highlight SCXW226907964 BCX8" s=
+tyle=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW226907964 BCX8=
+">Manuten=C3=A7=C3=A3o: altera=C3=A7=C3=A3o, cria=C3=A7=C3=A3o ou exclus=C3=
+=A3o</span></span></span></span></span></u></p>
+<p><span>A atualiza=C3=A7=C3=A3o de um vocabul=C3=A1rio controlado =C3=A9 t=
+arefa permanente. Periodicamente, pode ser necess=C3=A1rio criar, substitui=
+r ou corrigir. Essa tarefa =C3=A9 chamada de Manuten=C3=A7=C3=A3o da Taxono=
+mia.</span><span>&nbsp;</span></p>
+<p><span>De acordo com a l=C3=B3gica de constru=C3=A7=C3=A3o da Taxonomia d=
+e Conte=C3=BAdo Corporativo do Bradesco, =C3=A9 importante pensar se novos =
+tipos documentais surgem no cotidiano da Institui=C3=A7=C3=A3o, se recebem =
+novos nomes para se adequarem =C3=A0 legisla=C3=A7=C3=A3o ou normativos ou =
+se alguma parte de sua estrutura deixa de&nbsp;por&nbsp;for=C3=A7a legal.</=
+span><span>&nbsp;</span></p>
+<p><span><span class=3D"TextRun Highlight SCXW149847383 BCX8" style=3D"colo=
+r: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW149847383 BCX8">Categorias=
+: N=C3=A3o podem ser alterados. Sugere-se fortemente n=C3=A3o criar novas e=
+ n=C3=A3o&nbsp;</span><span class=3D"NormalTextRun SCXW149847383 BCX8">excl=
+u=C3=AD-las</span><span class=3D"NormalTextRun SCXW149847383 BCX8">.</span>=
+</span><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rgb(=
+0,0,0);">&nbsp;</span></span></p>
+<p><span><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"TextRun Highlight SCXW190676595 BCX8" style=3D"co=
+lor: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW190676595 BCX8">Tipos do=
+cumentais: No n=C3=ADvel dos tipos documentais =C3=A9 poss=C3=ADvel que sur=
+jam altera=C3=A7=C3=B5es, ou ainda, novos tipos documentais, em todos&nbsp;=
+</span><span class=3D"NormalTextRun SCXW190676595 BCX8">a</span><span class=
+=3D"NormalTextRun SCXW190676595 BCX8">s categorias.</span></span><span clas=
+s=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</=
+span></span></span></p>
+<p><br></p>
+<p><strong><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color=
+: rgb(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"NormalTextRun SCXW75348219 BCX8">L=C3=B3gica de C=
+lassifica=C3=A7=C3=A3o e Implementa=C3=A7=C3=A3o</span></span></span></span=
+></strong></p>
+<p><span><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"TextRun SCXW136179793 BCX8" style=3D"color: rgb(0,0=
+,0);"><span class=3D"NormalTextRun SCXW136179793 BCX8">A l=C3=B3gica de cla=
+ssifica=C3=A7=C3=A3o ser=C3=A1 implementada atrav=C3=A9s de regras</span><s=
+pan class=3D"NormalTextRun SCXW136179793 BCX8">&nbsp;de classifica=C3=A7=C3=
+=A3o de produto, processos, tipo de documentos e identifica=C3=A7=C3=A3o</s=
+pan><span class=3D"NormalTextRun SCXW136179793 BCX8">&nbsp;do cliente.</spa=
+n><span class=3D"NormalTextRun SCXW136179793 BCX8">&nbsp;Essas regras anali=
+sar=C3=A3o os metadados dispon=C3=ADveis para cada documento. Inicialmente,=
+ ser=C3=A1 um sistema baseado em regras, mas com a possibilidade de evolu=
+=C3=A7=C3=A3o para modelos de aprendizado de m=C3=A1quina (Machine Learning=
+) caso a complexidade aumente ou se deseje uma classifica=C3=A7=C3=A3o mais=
+ granular baseada no conte=C3=BAdo textual dos documentos.</span><span clas=
+s=3D"NormalTextRun SCXW136179793 BCX8">&nbsp;</span></span></span></span></=
+span></span></p>
+<p><br></p>
+<p><strong><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color=
+: rgb(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"EOP Selected SCXW136179793 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"TextRun SCXW61461068 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"NormalTextRun SCXW61461068 BCX8">F</span><span clas=
+s=3D"NormalTextRun SCXW61461068 BCX8">luxo de decis=C3=A3o:</span></span><s=
+pan class=3D"EOP Selected SCXW61461068 BCX8" style=3D"color: rgb(0,0,0);">&=
+nbsp;</span></span></span></span></span></strong></p>
+<p><u><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rgb(0=
+,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rgb(0,0=
+,0);"><span class=3D"EOP Selected SCXW136179793 BCX8" style=3D"color: rgb(0=
+,0,0);"><span class=3D"TextRun SCXW79772760 BCX8" style=3D"color: rgb(0,0,0=
+);"><span class=3D"NormalTextRun SCXW79772760 BCX8">1.</span></span><span c=
+lass=3D"TextRun SCXW79772760 BCX8" style=3D"color: rgb(0,0,0);"><span class=
+=3D"NormalTextRun SCXW79772760 BCX8">&nbsp;</span><span class=3D"NormalText=
+Run SCXW79772760 BCX8">Verificar a presen=C3=A7a e validade do&nbsp;</span>=
+<span class=3D"NormalTextRun SCXW79772760 BCX8">id_cliente</span><span clas=
+s=3D"NormalTextRun SCXW79772760 BCX8">.</span></span><span class=3D"EOP Sel=
+ected SCXW79772760 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;</span></span><=
+/span></span></span></u></p>
+<p><br></p>
+<p><u><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rgb(0=
+,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: rgb=
+(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rgb(0,0=
+,0);"><span class=3D"EOP Selected SCXW136179793 BCX8" style=3D"color: rgb(0=
+,0,0);"><span class=3D"TextRun SCXW64869814 BCX8" style=3D"color: rgb(0,0,0=
+);"><span class=3D"NormalTextRun SCXW64869814 BCX8">2.</span></span><span c=
+lass=3D"TextRun SCXW64869814 BCX8" style=3D"color: rgb(0,0,0);"><span class=
+=3D"NormalTextRun SCXW64869814 BCX8">&nbsp;</span><span class=3D"NormalText=
+Run SCXW64869814 BCX8">Se&nbsp;</span><span class=3D"NormalTextRun SCXW6486=
+9814 BCX8">id_cliente</span><span class=3D"NormalTextRun SCXW64869814 BCX8"=
+> presente:&nbsp;</span></span></span></span></span></span></u></p>
+<p><span><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"EOP Selected SCXW136179793 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"EOP Selected SCXW64869814 BCX8" style=3D"color: r=
+gb(0,0,0);">a- </span></span></span></span></span></span><span style=3D"let=
+ter-spacing: 0.0px;">Analisar outros metadados comoProduto, Processo etipo_=
+documento,&nbsp;se for um cliente correntista, identificar a presen=C3=A7a =
+de&nbsp;conta&nbsp;e&nbsp;ag=C3=AAncia.</span><span style=3D"letter-spacing=
+: 0.0px;"> </span></p>
+<p><span style=3D"letter-spacing: 0.0px;">b- </span><span style=3D"letter-s=
+pacing: 0.0px;">Se o contexto aponta para dados intr=C3=ADnsecos do indiv=
+=C3=ADduo (</span><span style=3D"letter-spacing: 0.0px;">ex</span><span sty=
+le=3D"letter-spacing: 0.0px;">: documento de identidade), classificar como =
+Pessoal. </span></p>
+<p><span style=3D"letter-spacing: 0.0px;">c- </span><span style=3D"letter-s=
+pacing: 0.0px;">Se o contexto aponta para uma transa=C3=A7=C3=A3o, produto =
+ou servi=C3=A7o vinculado ao cliente (</span><span style=3D"letter-spacing:=
+ 0.0px;">ex</span><span style=3D"letter-spacing: 0.0px;">: contrato, extrat=
+o de conta), classificar como Neg=C3=B3cio.</span></p>
+<p><br></p>
+<p><u><span style=3D"letter-spacing: 0.0px;"><span class=3D"NormalTextRun S=
+CXW121146997 BCX8" style=3D"color: rgb(0,0,0);">3. Se&nbsp;</span><span cla=
+ss=3D"NormalTextRun SCXW121146997 BCX8" style=3D"color: rgb(0,0,0);">id_cli=
+ente</span><span class=3D"NormalTextRun SCXW121146997 BCX8" style=3D"color:=
+ rgb(0,0,0);">&nbsp;ausente ou n=C3=A3o aplic=C3=A1vel:</span></span></u></=
+p>
+<p><span style=3D"letter-spacing: 0.0px;"><span class=3D"NormalTextRun SCXW=
+121146997 BCX8" style=3D"color: rgb(0,0,0);">a- <span class=3D"NormalTextRu=
+n SCXW116359571 BCX8" style=3D"color: rgb(0,0,0);">Analisar metadados como&=
+nbsp;</span><span class=3D"NormalTextRun SCXW116359571 BCX8" style=3D"color=
+: rgb(0,0,0);">unidade organizacional</span><span class=3D"NormalTextRun SC=
+XW116359571 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;ou&nbsp;</span><span c=
+lass=3D"NormalTextRun SCXW116359571 BCX8" style=3D"color: rgb(0,0,0);">tipo=
+_documento</span><span class=3D"NormalTextRun SCXW116359571 BCX8" style=3D"=
+color: rgb(0,0,0);">.</span></span></span></p>
+<p><span style=3D"letter-spacing: 0.0px;"><span class=3D"NormalTextRun SCXW=
+121146997 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun S=
+CXW116359571 BCX8" style=3D"color: rgb(0,0,0);">b- <span class=3D"TextRun S=
+CXW90071712 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun=
+ SCXW90071712 BCX8">Se o contexto indica um documento de escopo interno, ad=
+ministrativo ou corporativo geral, classificar como Organiza=C3=A7=C3=A3o.<=
+/span></span><span class=3D"EOP SCXW90071712 BCX8" style=3D"color: rgb(0,0,=
+0);">&nbsp;</span></span></span></span></p>
+<p><br></p>
+<p><span style=3D"letter-spacing: 0.0px;"><span class=3D"NormalTextRun SCXW=
+121146997 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun S=
+CXW116359571 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"EOP SCXW9007=
+1712 BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"TextRun SCXW65338711=
+ BCX8" style=3D"color: rgb(0,0,0);"><span class=3D"NormalTextRun SCXW653387=
+11 BCX8">Ser=C3=A1 fundamental um processo de refinamento cont=C3=ADnuo des=
+sas regras com base no feedback dos usu=C3=A1rios e na an=C3=A1lise dos res=
+ultados da classifica=C3=A7=C3=A3o. A Tabela de Classifica=C3=A7=C3=A3o, co=
+nforme descrito no desenho da arquitetura, armazenar=C3=A1 o<span>&nbsp;</s=
+pan></span><span class=3D"NormalTextRun SCXW65338711 BCX8">id_documento</sp=
+an><span class=3D"NormalTextRun SCXW65338711 BCX8"><span>&nbsp;</span>e a<s=
+pan>&nbsp;</span></span><span class=3D"NormalTextRun SCXW65338711 BCX8">cat=
+egoria_documento</span><span class=3D"NormalTextRun SCXW65338711 BCX8"><spa=
+n>&nbsp;</span>resultante, permitindo auditoria e ajustes.</span></span><sp=
+an class=3D"EOP Selected SCXW65338711 BCX8" style=3D"color: rgb(0,0,0);">&n=
+bsp;</span></span></span></span></span></p>
+<p><br></p>
+<p><strong><span>L=C3=B3gica de Classifica=C3=A7=C3=A3o:</span></strong><sp=
+an>&nbsp;</span></p>
+<ol>
+<li><strong><span>Se&nbsp;id_cliente&nbsp;est=C3=A1 presente e v=C3=A1lido<=
+/span></strong><span>:</span><span>&nbsp;</span></li>
+</ol>
+<ul>
+<li><span>Se&nbsp;tipo_documento&nbsp;for identidade, CPF, RG =E2=86=92&nbs=
+p;escopo_classificacao&nbsp;=3D 'Pessoal'</span><span>&nbsp;</span></li>
+</ul>
+<ul>
+<li><span>Se&nbsp;tipo_documento&nbsp;for contrato, extrato, fatura =E2=86=
+=92&nbsp;escopo_classificacao&nbsp;=3D 'Neg=C3=B3cio'</span><span>&nbsp;</s=
+pan></li>
+</ul>
+<ol>
+<li><strong><span>Se&nbsp;id_cliente&nbsp;est=C3=A1 ausente ou nulo</span><=
+/strong><span>:</span><span>&nbsp;</span></li>
+</ol>
+<ul>
+<li><span>Se&nbsp;tipo_documento&nbsp;for ata, memorando, pol=C3=ADtica int=
+erna =E2=86=92&nbsp;escopo_classificacao&nbsp;=3D 'Organiza=C3=A7=C3=A3o'</=
+span><span>&nbsp;</span></li>
+</ul>
+<p><br></p>
+<p><strong>Exemplo de Classifica=C3=A7=C3=A3o</strong></p>
+<ul style=3D"list-style-type: square;">
+<li><u>Taxonomia por produto</u></li>
+</ul>
+<p><strong>Produto</strong></p>
+<p>1-Contas&nbsp; &nbsp; &nbsp; &nbsp; <strong>Processo</strong>&nbsp;&nbsp=
+;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n=
+bsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n=
+bsp; &nbsp;78- Abertura&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nb=
+sp; <strong>Tipo Documento (ICOR)</strong></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 61- Abertura&n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CADASTRO DE PE=
+SSOA F=C3=8DSICA =E2=80=93 6</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 62- Abertura&n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; REGISTRO GERAL=
+ SEM CPF =E2=80=93 7</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 66- Abertura&n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; REGISTRO GERAL=
+ COM CPF =E2=80=93 547</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; =
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;CARTEI=
+RA NACIONAL HABILITA=C3=87=C3=83O =E2=80=93 8</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; REG. NACION=
+AL DE ESTRANGEIRO =E2=80=93 23</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; =
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;PASSAP=
+ORTE NACIONAL =E2=80=93 22</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PASSAPORTE =
+INTERNACIONAL =E2=80=93 31</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO ADES=
+=C3=83O A PROD E SERV PF-86</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CONTA F=C3=81CIL-87</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CESTA B=C3=81SICA-88</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CESTA COMPLETA-89</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CESTA F=C3=81CIL-90</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CESTA EXCLUSIV-91</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CESTA EXCL PLU-92</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CONTA UNIVERS-93</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO OP=C3=
+=87=C3=83O C S CONTA B CELULA-94</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO ADES=
+=C3=83O CESTA SERVI=C3=87O BP-95</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CART=C3=83O=
+ DE ASSINATURA PF-97</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO DE OP=
+=C3=87=C3=83O =C3=80 CESTA DE SERVI=C3=87OS-3001</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO DE EX=
+CLUS=C3=83O =C3=80 CESTA DE SERVI=C3=87OS-3002</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO DE N=
+=C3=83O ADES=C3=83O =C3=80 CESTA DE SERVI=C3=87OS-3003</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO DE AL=
+TERA=C3=87=C3=83O =C3=80 CESTA DE SERVI=C3=87OS-3004</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TERMO DE CA=
+NCEL. =C3=80 CESTA DE SERVI=C3=87OS-3005</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; COMPROVANTE=
+ DE ENDERE=C3=87O-541</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; COMPROVANTE=
+ DE RENDA-557</p>
+<p><br></p>
+<p><strong>Tabela de metadados</strong></p>
+<div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<tbody class=3D"">
+<tr class=3D"">
+<td style=3D"text-align: center;" rowspan=3D"3" class=3D"confluenceTd"><p><=
+br></p><p><strong>Nome</strong></p></td>
+<td style=3D"text-align: center;" rowspan=3D"3" class=3D"confluenceTd"><p><=
+br></p><p><strong>Descri=C3=A7=C3=A3o do metadado</strong></p></td>
+<td style=3D"text-align: center;" rowspan=3D"3" class=3D"confluenceTd"><p><=
+br></p><p><strong>Tipo</strong></p></td>
+<td style=3D"text-align: center;" rowspan=3D"3" class=3D"confluenceTd"><p><=
+br></p><p><strong>Tamanho</strong></p></td>
+<td style=3D"text-align: center;" class=3D"confluenceTd"><strong>Obrigatori=
+edade</strong></td>
+</tr>
+<tr class=3D"">
+<td style=3D"text-align: center;" class=3D"confluenceTd"><strong>Sim</stron=
+g></td>
+</tr>
+<tr class=3D"">
+<td style=3D"text-align: center;" class=3D"confluenceTd"><strong>N=C3=A3o</=
+strong></td>
+</tr>
+<tr class=3D"">
+<td colspan=3D"5" class=3D"confluenceTd">Metadados para armazenamento de co=
+nte=C3=BAdo no reposit=C3=B3rio corporativo</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">ID_Produto</td>
+<td class=3D"confluenceTd">C=C3=B3digo do Neg=C3=B3cio responsavel pelo doc=
+umento</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">C=C3=B3digo_Processo</td>
+<td class=3D"confluenceTd">C=C3=B3digo de identifica=C3=A7=C3=A3o do proces=
+so</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">C=C3=B3digo_Documento (ICOR)</td>
+<td class=3D"confluenceTd">Identifica o tipo de documento cadastrado na tax=
+onomia.</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">ID_Cliente</td>
+<td class=3D"confluenceTd">C=C3=B3digo de identifica=C3=A7=C3=A3o do client=
+e (CPF/CNPJ)</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Ag=C3=AAncia</td>
+<td class=3D"confluenceTd">C=C3=B3digo de jun=C3=A7=C3=A3o da Ag=C3=AAncia =
+do documento</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Conta</td>
+<td class=3D"confluenceTd">Numero da conta atrelada ao processo</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Data_Cria=C3=A7=C3=A3o</td>
+<td class=3D"confluenceTd">Registra a data de entrada do documento no repos=
+it=C3=B3rio</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Usu=C3=A1rio_de _Cria=C3=A7=C3=A3o</td>
+<td class=3D"confluenceTd">C=C3=B3digo do funcion=C3=A1rio/Sisitema respons=
+=C3=A1vel pela captura.</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td rowspan=3D"14" class=3D"confluenceTd"><p><br></p><p><br></p><p><br></p>=
+<p><br></p><p><br></p><p><br></p><p><br></p><p>C=C3=B3digo_Status_Documento=
+</p></td>
+<td class=3D"confluenceTd">Armazena o c=C3=B3digo referente a situa=C3=A7=
+=C3=A3o do documento:</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">0 =E2=80=93 Documento ativo (n=C3=A3o certificad=
+o);</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">1 =E2=80=93 Documento rejeitado;</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">2 =E2=80=93 Documento assinalado para an=C3=A1li=
+se anti-fraude;</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">3 - INIBIDO_NAO_certificado</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">8 - Exclu=C3=ADdo_Nao_certificado</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">9 - Documento em Analise</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">10 =E2=80=93 Documento certificado ativo;</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">11 =E2=80=93 Documento certificado rejeitado;</t=
+d>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">12 =E2=80=93 Documento certificado assinalado pa=
+ra an=C3=A1lise anti-fraude;</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">13 - INIBIDO_certificado</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">18 - Exclu=C3=ADdo certificado</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">19 - Documento Inativo</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">20 - Documento Vencido</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">99 =E2=80=93 Assinatura pks7.</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Identificador_Disponibiliza_Canais</td>
+<td class=3D"confluenceTd">Informar se o documento poder=C3=A1 ser disponib=
+ilizado ao cliente atrav=C3=A9s dos Canais Digitais.</td>
+<td class=3D"confluenceTd">Booleano</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td rowspan=3D"5" class=3D"confluenceTd"><p><br></p><p><br></p><p>C=C3=B3di=
+go_Origem_Documento</p></td>
+<td class=3D"confluenceTd">C=C3=B3digo correspondente a origem do documento=
+</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">1=3D Original</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">2=3D C=C3=B3pia Autenticada em cart=C3=B3rio</td=
+>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">3=3D C=C3=B3pia Autenticada Administrativamente<=
+/td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">4=3D C=C3=B3pia Simples</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Digitizado</td>
+<td class=3D"confluenceTd">Identifica se o documento =C3=A9 digitizado</td>
+<td class=3D"confluenceTd">Booleano</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">C=C3=B3digo_Identifica=C3=A7=C3=A3o_Pessoa</td>
+<td class=3D"confluenceTd">C=C3=B3digo para identificar se =C3=A9 um CPF ou=
+ CNPJ</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Tipo_Arquivo</td>
+<td class=3D"confluenceTd">Extens=C3=A3o, ex: (pdf, jpeg, tiff, etc.)</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Tamanho_Arquivo</td>
+<td class=3D"confluenceTd">Identifica o tamanho do arquivo armazenado</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Hash_Documento</td>
+<td class=3D"confluenceTd">Identifica=C3=A7=C3=A3o =C3=BAnica para cada doc=
+umento (Evitar duplicados)</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">ID_Documento</td>
+<td class=3D"confluenceTd">Indentificador =C3=BAnico do documento no reposi=
+t=C3=B3rio.</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Titulo_Documento</td>
+<td class=3D"confluenceTd">Nome do documento</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Unidade_Organizacional</td>
+<td class=3D"confluenceTd">C=C3=B3digo da jun=C3=A7=C3=A3o (ag=C3=AAncia, d=
+epartamento) de captura.</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Canal</td>
+<td class=3D"confluenceTd">Identifica o Canal de entrada do documento</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Centro_de_Custo</td>
+<td class=3D"confluenceTd">Indica o centro de custo responsavel pelo neg=C3=
+=B3cio</td>
+<td class=3D"confluenceTd">Num=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Numero da opera=C3=A7=C3=A3o</td>
+<td class=3D"confluenceTd">N=C3=BAmero que identifica o processo de neg=C3=
+=B3cio (Contrato, proposta, etc.)</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Data Negocia=C3=A7=C3=A3o</td>
+<td class=3D"confluenceTd">Data que foi efetuada a contrata=C3=A7=C3=A3o</t=
+d>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Data Liquida=C3=A7=C3=A3o</td>
+<td class=3D"confluenceTd">Data que ser=C3=A1 liquidada a contrata=C3=A7=C3=
+=A3o, data de encerramento da conta</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+<tr class=3D"">
+<td colspan=3D"5" class=3D"confluenceTd">Metadados GACD</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Protocolo_GACD</td>
+<td class=3D"confluenceTd">Numero do protocolo gerado ap=C3=B3s assinatura =
+do documento.</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">Sim</td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Status_GACD</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr class=3D"">
+<td class=3D"confluenceTd">Tipo_assinatura</td>
+<td class=3D"confluenceTd">GACD,DOCSIGN</td>
+<td class=3D"confluenceTd">Alfanum=C3=A9rico</td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">N=C3=A3o</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br></p>
+<p><span><span class=3D"EOP Selected SCXW149847383 BCX8" style=3D"color: rg=
+b(0,0,0);"><span class=3D"EOP Selected SCXW190676595 BCX8" style=3D"color: =
+rgb(0,0,0);"><span class=3D"TextRun SCXW75348219 BCX8" style=3D"color: rgb(=
+0,0,0);"><span class=3D"EOP Selected SCXW136179793 BCX8" style=3D"color: rg=
+b(0,0,0);">&nbsp;</span></span></span></span></span></p>
+<p><span><span class=3D"TextRun SCXW47599111 BCX8" style=3D"color: rgb(0,0,=
+0);"><span class=3D"EOP SCXW200828756 BCX8" style=3D"color: rgb(0,0,0);"><s=
+pan class=3D"EOP Selected SCXW183143665 BCX8" style=3D"color: rgb(0,0,0);">=
+<span class=3D"EOP SCXW90102602 BCX8" style=3D"color: rgb(0,0,0);"><span cl=
+ass=3D"EOP Selected SCXW182535573 BCX8" style=3D"color: rgb(0,0,0);">&nbsp;=
+</span></span></span></span></span></span></p>
+    </div>
+</body>
+</html>
+------=_Part_2400_594993808.1786035658497--
